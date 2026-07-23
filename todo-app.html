@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gokul — Task 4: To-Do App (Local Storage)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="todo-app.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="logo"><i class="fa-solid fa-shield-halved"></i> GOKUL<span class="logo-dot">.</span></span>
+      <span class="header-tag">Task 4 — To-Do App with Local Storage</span>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1><i class="fa-solid fa-list-check"></i> My Tasks</h1>
+      <p class="lead">Add tasks below. Refresh the page — they'll still be here, saved via <code>localStorage</code>.</p>
+
+      <div class="todo-box">
+        <div class="todo-input-row">
+          <input type="text" id="todoInput" placeholder="What needs doing?" />
+          <button id="addTodoBtn" class="btn btn-primary"><i class="fa-solid fa-plus"></i> Add</button>
+        </div>
+
+        <div class="todo-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="todoList" class="todo-list"></ul>
+
+        <div class="todo-footer">
+          <span id="itemsLeft">0 items left</span>
+          <button id="clearCompletedBtn" class="clear-btn">Clear completed</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">Built for the ApexPlanet Software Pvt Ltd Internship &mdash; Task 4</p>
+    </div>
+  </footer>
+
+  <script src="todo-app.js"></script>
+</body>
+</html>
